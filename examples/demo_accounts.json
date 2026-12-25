@@ -1,0 +1,28 @@
+[
+  {
+    "account": "Demo Consumer Goods A (fictional)",
+    "signals": {
+      "industry_fit": {"status": "supported", "evidence": "Synthetic fixture: FMCG manufacturer"},
+      "distribution_complexity": {"status": "supported", "evidence": "Synthetic fixture: multi-region distributor network"},
+      "field_sales_need": {"status": "supported", "evidence": "Synthetic fixture: field sales scheduling requirement"},
+      "digital_initiative": {"status": "supported", "evidence": "Synthetic fixture: sales digitalization program"},
+      "buyer_role_identified": {"status": "unknown"}
+    }
+  },
+  {
+    "account": "Demo Consumer Goods B (fictional)",
+    "signals": {
+      "industry_fit": {"status": "supported", "evidence": "Synthetic fixture: packaged food manufacturer"},
+      "distribution_complexity": {"status": "supported", "evidence": "Synthetic fixture: retail distributor network"},
+      "field_sales_need": {"status": "unknown"},
+      "digital_initiative": {"status": "unknown"},
+      "buyer_role_identified": {"status": "unknown"}
+    }
+  },
+  {
+    "account": "Demo Software Studio C (fictional)",
+    "signals": {
+      "industry_fit": {"status": "contradicted", "evidence": "Synthetic fixture: software development agency"}
+    }
+  }
+]

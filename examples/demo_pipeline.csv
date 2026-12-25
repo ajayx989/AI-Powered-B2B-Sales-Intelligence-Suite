@@ -1,0 +1,4 @@
+﻿account,score_min,score_max,evidence_coverage_pct,priority
+Demo Consumer Goods A (fictional),90,100,90,High
+Demo Consumer Goods B (fictional),55,100,55,Research required
+Demo Software Studio C (fictional),0,70,30,Out of ICP
